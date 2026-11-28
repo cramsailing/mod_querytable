@@ -2,7 +2,7 @@
 
 A small Joomla site module that shows the results of a read-only SQL query as a searchable, sortable table.
 
-**Status:** not yet released. The code comes from a module in use on a Joomla 6.2.1 site. This renamed version passes its automated tests and has been tested on a Joomla 6.2.1 test site. Since the ARI conversion tools below were changed for this version, they have not converted a real module.
+**Status:** version 1.0.0 is the [first release](https://github.com/cramsailing/mod_querytable/releases/tag/v1.0.0). The code comes from a module in use on a Joomla 6.2.1 site. This renamed version passes its automated tests and has been tested on a Joomla 6.2.1 test site. Since the ARI conversion tools below were changed for this version, they have not converted a real module.
 
 ## Using the module
 
@@ -15,7 +15,7 @@ Each table is a "Query Table" site module with three settings: the SQL query, ro
 
 ### Adding a table
 
-1. Build the zip (`sh scripts/build.sh`) and install it in Joomla.
+1. Download `mod_querytable-1.0.0.zip` from the [release](https://github.com/cramsailing/mod_querytable/releases/tag/v1.0.0) (or build it with `sh scripts/build.sh`) and install it in Joomla.
 2. System → Site Modules → New → **Query Table**.
 3. Enter a title and the query. Set rows per page and the search box.
 4. Publish the module in a template position. To show it inside an article instead, leave Position empty, assign it to all pages, and put `{loadmoduleid N}` (the module ID) in the article.
