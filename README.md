@@ -2,7 +2,7 @@
 
 A small Joomla site module that shows the results of a read-only SQL query as a searchable, sortable table.
 
-**Status:** not yet released. The code comes from a module in use on a Joomla 6.2.1 site. This renamed version passes its automated tests but **has not yet been installed in Joomla**.
+**Status:** not yet released. The code comes from a module in use on a Joomla 6.2.1 site. This renamed version passes its automated tests and has been tested on a Joomla 6.2.1 test site. Since the ARI conversion tools below were changed for this version, they have not converted a real module.
 
 ## Using the module
 
