@@ -1,0 +1,28 @@
+.querytable { width: 100%; overflow-x: auto; font-style: normal; text-align: left; }
+.querytable-bar { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; align-items: center; margin: .5rem 0; }
+.querytable-bar select, .querytable-bar input { width: auto; display: inline-block; margin: 0 .35rem; padding: .2rem .4rem; }
+.querytable-table { width: 100%; border-collapse: collapse; }
+.querytable-table th, .querytable-table td { padding: .35rem .6rem; border-bottom: 1px solid #ccc; text-align: left; vertical-align: top; }
+.querytable-table th { border-bottom: 2px solid #555; }
+.querytable-table tbody tr:nth-child(even) { background: rgba(0, 0, 0, .04); }
+.querytable-sort { all: unset; cursor: pointer; font-weight: 700; }
+.querytable-sort:focus-visible { outline: 2px solid; outline-offset: 2px; }
+.querytable-sort::after { content: " \2195"; opacity: .35; }
+th[aria-sort="ascending"] .querytable-sort::after { content: " \2191"; opacity: 1; }
+th[aria-sort="descending"] .querytable-sort::after { content: " \2193"; opacity: 1; }
+.querytable-pages button { margin-left: .5rem; padding: .2rem .7rem; cursor: pointer; }
+.querytable-pages button:disabled { cursor: default; opacity: .45; }
+.querytable-filtered { display: none; }
+
+/* Other pages are hidden on screen only, so printing includes every matching row. */
+@media screen {
+  .querytable-offpage { display: none; }
+}
+
+@media print {
+  .querytable { overflow: visible; }
+  .querytable-bar { display: none; }
+  .querytable-table thead { display: table-header-group; }
+  .querytable-table tr { break-inside: avoid; }
+  .querytable-sort::after { content: none !important; }
+}

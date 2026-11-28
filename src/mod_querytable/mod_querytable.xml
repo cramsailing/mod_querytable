@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>mod_querytable</name>
+    <author>Query Table contributors</author>
+    <creationDate>November 2026</creationDate>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>MOD_QUERYTABLE_XML_DESCRIPTION</description>
+    <namespace path="src">Querytable\Module\Querytable</namespace>
+    <files>
+        <folder module="mod_querytable">services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+        <folder>language</folder>
+    </files>
+    <media destination="mod_querytable" folder="media">
+        <filename>joomla.asset.json</filename>
+        <folder>js</folder>
+        <folder>css</folder>
+    </media>
+    <config>
+        <fields name="params" addruleprefix="Querytable\Module\Querytable\Site\Rule">
+            <fieldset name="basic">
+                <field name="query" type="textarea" filter="raw" validate="readonlyquery" required="true"
+                    rows="20" cols="80" class="font-monospace"
+                    label="MOD_QUERYTABLE_FIELD_QUERY" description="MOD_QUERYTABLE_FIELD_QUERY_DESC" />
+                <field name="page_length" type="list" default="10" label="MOD_QUERYTABLE_ROWS_PER_PAGE">
+                    <option value="10">10</option>
+                    <option value="25">25</option>
+                    <option value="50">50</option>
+                    <option value="100">100</option>
+                </field>
+                <field name="search" type="radio" layout="joomla.form.field.radio.switcher" default="1"
+                    label="MOD_QUERYTABLE_FIELD_SEARCH">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+            </fieldset>
+        </fields>
+    </config>
+</extension>

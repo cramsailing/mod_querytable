@@ -1,0 +1,15 @@
+.DS_Store
+
+# build output
+dist/
+*.zip
+
+# never commit: backups, dumps, logs, credentials, or queries from a real site
+*.jpa
+*.sql.gz
+*.dump
+*.csv
+*.log
+backups/
+.env
+configuration.php

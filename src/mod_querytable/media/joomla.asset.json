@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
+  "name": "mod_querytable",
+  "version": "1.0.0",
+  "assets": [
+    { "name": "mod_querytable.table", "type": "style", "uri": "mod_querytable/table.css" },
+    { "name": "mod_querytable.table", "type": "script", "uri": "mod_querytable/table.js", "attributes": { "defer": true } }
+  ]
+}
