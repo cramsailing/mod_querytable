@@ -1,0 +1,9 @@
+parameters:
+    level: 5
+    phpVersion: 80300
+    paths:
+        - src
+        - scripts
+        - tests/run.php
+    bootstrapFiles:
+        - tests/stubs/joomla.php

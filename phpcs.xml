@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<ruleset name="mod_querytable">
+    <description>PSR-12 coding style.</description>
+    <arg name="colors"/>
+    <arg value="sp"/>
+    <arg name="extensions" value="php"/>
+    <file>src</file>
+    <file>scripts</file>
+    <file>tests</file>
+    <exclude-pattern>tests/stubs/*</exclude-pattern>
+    <!-- Templates mix HTML and PHP, which PSR-12 does not describe. -->
+    <exclude-pattern>*/tmpl/*</exclude-pattern>
+
+    <rule ref="PSR12"/>
+
+    <!-- Joomla files start with the `defined('_JEXEC') or die` guard, and the CLI scripts and tests run code. -->
+    <rule ref="PSR1.Files.SideEffects">
+        <severity>0</severity>
+    </rule>
+
+    <!-- Wrapped lines make the SQL-handling code harder to read. Keep a soft limit. -->
+    <rule ref="Generic.Files.LineLength">
+        <properties>
+            <property name="lineLimit" value="140"/>
+            <property name="absoluteLineLimit" value="0"/>
+        </properties>
+    </rule>
+</ruleset>

@@ -137,14 +137,16 @@ $check(str_contains($html, '&lt;b&gt;') && !str_contains($html, '<table'), 'a me
 require $root . '/scripts/lib/guard.php';
 require $root . '/scripts/lib/bootstrap.php';
 
-foreach ([
+foreach (
+    [
     ['mysite', 'mysite', true, 'matching name'],
     ['mysite', null, false, 'no name'],
     ['mysite', '', false, 'empty name'],
     ['mysite', 'mysite_test', false, 'another database'],
     ['mysite', 'MYSITE', false, 'different spelling'],
     ['mysite', '1', false, 'vague value'],
-] as [$database, $named, $allowed, $name]) {
+    ] as [$database, $named, $allowed, $name]
+) {
     $check((querytableRefusal($database, $named) === null) === $allowed, "guard: $name");
 }
 
