@@ -83,10 +83,35 @@ namespace Joomla\Database {
     interface DatabaseInterface
     {
         /** @return $this */
-        public function setQuery(string $query);
+        public function setQuery(string|QueryInterface $query);
 
         /** @return array<int, array<string, mixed>>|null */
         public function loadAssocList();
+
+        /** @return mixed */
+        public function loadResult();
+
+        /** @return \Joomla\Database\QueryInterface */
+        public function getQuery(bool $new = false);
+
+        public function quoteName(string $name): string;
+
+        public function quote(string $text): string;
+    }
+
+    interface QueryInterface
+    {
+        /** @return $this */
+        public function select(string $columns);
+
+        /** @return $this */
+        public function from(string $table);
+
+        /** @return $this */
+        public function where(string $conditions);
+
+        /** @return $this */
+        public function bind(string $key, mixed &$value, string $dataType = '');
     }
 
     class ParameterType
