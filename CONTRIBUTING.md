@@ -37,7 +37,7 @@ site. The `.gitignore` blocks the common cases.
 
 1. Move the `Unreleased` entries in the changelog under a new version heading with its date.
 2. Set the same version in `src/mod_querytable/mod_querytable.xml` (and the README download name).
-3. Merge to `main`, then tag `vX.Y.Z` and publish a GitHub release with the zip from `sh scripts/build.sh`.
+3. Merge to `main`, then push a tag `vX.Y.Z`. The Release workflow checks the tag matches the manifest, runs the tests, builds the zip and publishes a GitHub release with the zip, a SHA-256 checksum and the changelog notes.
 
 ## Conduct
 
