@@ -8,6 +8,7 @@ All notable changes are recorded here. The format follows
 
 ### Added
 
+- PSR-12 coding style check (PHP_CodeSniffer), static analysis (PHPStan, level 5) and `.editorconfig`, run in CI.
 - Repository documentation: security policy, contributing guide, code of conduct, issue and pull request templates, code owners, Dependabot for GitHub Actions.
 - Release workflow: pushing a `v*` tag builds the zip and publishes a GitHub release with a SHA-256 checksum.
 

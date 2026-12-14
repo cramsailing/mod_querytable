@@ -1,7 +1,9 @@
 .DS_Store
 
-# build output
+# build output and tooling
 dist/
+vendor/
+.phpunit.cache/
 *.zip
 
 # never commit: backups, dumps, logs, credentials, or queries from a real site

@@ -17,7 +17,19 @@ node --test tests/js/table.test.js      # JavaScript tests
 sh scripts/build.sh                     # build the installable zip into dist/
 ```
 
-CI runs the same checks plus `php -l` on every PHP file.
+Coding style (PSR-12) and static analysis need the dev tools, installed with Composer:
+
+```bash
+composer install
+composer cs        # coding style; `composer cs-fix` fixes what it can
+composer analyse   # PHPStan, level 5
+```
+
+PHPStan reads small stand-ins for the Joomla classes in `tests/stubs/joomla.php`.
+If you use a new Joomla class or method, add it there. `.editorconfig` sets
+indentation and line endings for most editors.
+
+CI runs all of the above plus `php -l` on every PHP file.
 
 ## Making a change
 
