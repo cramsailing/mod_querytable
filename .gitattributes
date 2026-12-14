@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.zip binary
+
+# Keep development files out of `git archive` exports
+/tests          export-ignore
+/scripts        export-ignore
+/.github        export-ignore
+/.gitattributes export-ignore
+/.gitignore     export-ignore

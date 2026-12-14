@@ -1,0 +1,43 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: For security problems, do not use this form. See SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Module version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: joomla
+    attributes:
+      label: Joomla version
+      placeholder: "6.2.1"
+    validations:
+      required: true
+  - type: input
+    id: php
+    attributes:
+      label: PHP version and database (MySQL/MariaDB)
+    validations:
+      required: true
+  - type: textarea
+    id: query
+    attributes:
+      label: Query (remove anything sensitive)
+      render: sql
+  - type: textarea
+    id: expected
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Relevant lines from mod_querytable.log.php
+      render: text

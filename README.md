@@ -50,6 +50,10 @@ node --test tests/js/table.test.js      # JavaScript tests
 sh scripts/build.sh                     # build the installable zip into dist/
 ```
 
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md). Changes are listed in the [changelog](CHANGELOG.md).
+
 ## License
 
 GPL-2.0-or-later. See [LICENSE](LICENSE).
